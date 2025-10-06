@@ -1,4 +1,7 @@
 # OpenAIChatBPythonackend
+Install dependencies
+pip install -r requirements.txt -v
+ 
 How to run
 Run from command prompt - 
 **.\venv\Scripts\Activate.ps1; python -m uvicorn fastapi_app:app --reload --port 8002
